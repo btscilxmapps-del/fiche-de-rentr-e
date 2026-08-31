@@ -96,6 +96,18 @@
   /* mrz */
   .mrz{margin:16px -10mm 0;background:#EEE7D6;border-top:2px solid var(--gold);
     padding:10px 16px;font-family:"Courier New",monospace;color:#3A4A6B;font-size:13px;letter-spacing:2px;line-height:1.7}
+  /* auto-evaluation grid */
+  .evallegend{font-size:13.5px;color:var(--ink);margin:10px 2px 8px}
+  .evallegend b{color:var(--navy)}
+  .evallegend .hint2{font-style:italic;color:#6A7180;font-size:12.5px}
+  .evalgrid{width:100%;border-collapse:collapse}
+  .evalgrid th,.evalgrid td{border:1px solid #D8D2C4}
+  .evalgrid .evalhead th{background:var(--navy);color:#fff;font:700 12px Arial;letter-spacing:.5px;padding:7px 4px;text-align:center}
+  .evalgrid .evalhead th:first-child{text-align:left;padding-left:12px}
+  .evalgrid td.crit{background:#FBF8F1;font:14px/1.35 Arial;color:var(--ink);padding:9px 12px;width:46%}
+  .evalgrid td.crit input[type=text]{border:none;border-bottom:1.5px solid var(--gold);background:transparent;font:14px Arial;padding:1px 2px;outline:none;width:150px}
+  .evalgrid td.mark{text-align:center;background:#fff;padding:8px 4px}
+  .evalgrid td.mark input{width:18px;height:18px;accent-color:var(--navy);cursor:pointer;margin:0}
   @media print{
     body{background:#fff}
     .toolbar{display:none}
@@ -434,6 +446,57 @@
     </div>
     </section>
 
+    <!-- 09 -->
+    <section class="secblock">
+    <div class="sec"><span class="n">09</span><span class="sep">│</span><span class="t">AUTO-ÉVALUATION</span><span class="tag">JE ME POSITIONNE</span></div>
+    <div class="evallegend"><b>Échelle :</b> 1 = très en difficulté&nbsp;&nbsp;→&nbsp;&nbsp;5 = maîtrise parfaite ou quasi parfaite&nbsp;&nbsp;<span class="hint2">(cochez une case par ligne)</span></div>
+    <table class="evalgrid">
+      <tr class="evalhead"><th>Compétence évaluée</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+      <tr><td class="crit">1.&nbsp; Mon niveau en anglais</td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="1" data-k="ev1_1"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="1" data-k="ev1_2"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="1" data-k="ev1_3"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="1" data-k="ev1_4"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="1" data-k="ev1_5"></td></tr>
+      <tr><td class="crit">2.&nbsp; Mon niveau en LVB — précisez : <input type="text" data-k="ev_lvb" placeholder="LVB"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="2" data-k="ev2_1"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="2" data-k="ev2_2"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="2" data-k="ev2_3"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="2" data-k="ev2_4"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="2" data-k="ev2_5"></td></tr>
+      <tr><td class="crit">3.&nbsp; Mon aisance avec les chiffres et les calculs</td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="3" data-k="ev3_1"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="3" data-k="ev3_2"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="3" data-k="ev3_3"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="3" data-k="ev3_4"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="3" data-k="ev3_5"></td></tr>
+      <tr><td class="crit">4.&nbsp; Ma capacité à comprendre les consignes</td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="4" data-k="ev4_1"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="4" data-k="ev4_2"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="4" data-k="ev4_3"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="4" data-k="ev4_4"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="4" data-k="ev4_5"></td></tr>
+      <tr><td class="crit">5.&nbsp; Ma capacité à analyser des documents</td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="5" data-k="ev5_1"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="5" data-k="ev5_2"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="5" data-k="ev5_3"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="5" data-k="ev5_4"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="5" data-k="ev5_5"></td></tr>
+      <tr><td class="crit">6.&nbsp; Ma capacité à gérer le temps pour réaliser un travail</td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="6" data-k="ev6_1"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="6" data-k="ev6_2"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="6" data-k="ev6_3"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="6" data-k="ev6_4"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="6" data-k="ev6_5"></td></tr>
+      <tr><td class="crit">7.&nbsp; Ma capacité à rédiger et à argumenter</td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="7" data-k="ev7_1"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="7" data-k="ev7_2"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="7" data-k="ev7_3"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="7" data-k="ev7_4"></td>
+        <td class="mark"><input type="checkbox" class="evbox" data-row="7" data-k="ev7_5"></td></tr>
+    </table>
+    </section>
+
     <div class="mrz">
       P&lt;FRA&lt;MARMIER&lt;&lt;COMMERCE&lt;INTERNATIONAL&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>
       BTSCI&lt;&lt;PONTARLIER&lt;&lt;XAVIER&lt;MARMIER&lt;25&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
@@ -449,6 +512,13 @@
   const oui = document.getElementById('jobOui'), non = document.getElementById('jobNon');
   oui.addEventListener('change', ()=>{ if(oui.checked) non.checked=false; save(); });
   non.addEventListener('change', ()=>{ if(non.checked) oui.checked=false; save(); });
+  // auto-evaluation : one checkbox per row
+  document.querySelectorAll('.evbox').forEach(cb=>{
+    cb.addEventListener('change', ()=>{
+      if(cb.checked) document.querySelectorAll('.evbox[data-row="'+cb.dataset.row+'"]').forEach(o=>{ if(o!==cb) o.checked=false; });
+      save();
+    });
+  });
 
   // photo insertion + calibration (object-fit: cover fills the ID frame)
   const box = document.getElementById('photoBox');
@@ -585,6 +655,23 @@
       +'<span style="color:#16294C;font-weight:bold">'+(chk('jobOui')?'\u2612':'\u2610')+' Oui&nbsp;&nbsp;&nbsp;'+(chk('jobNon')?'\u2612':'\u2610')+' Non</span><br><br>'
       +'Si oui, temps consacr\u00e9 par semaine : <b>'+(esc(val('heures'))||'____')+'</b> heures&nbsp;&nbsp;&nbsp; Nature de l\'emploi : '+(esc(val('nature'))||'&nbsp;')
       +'</td></tr></table>';
+    const evLab=['Mon niveau en anglais','Mon niveau en LVB','Mon aisance avec les chiffres et les calculs',
+      'Ma capacit\u00e9 \u00e0 comprendre les consignes','Ma capacit\u00e9 \u00e0 analyser des documents',
+      'Ma capacit\u00e9 \u00e0 g\u00e9rer le temps pour r\u00e9aliser un travail','Ma capacit\u00e9 \u00e0 r\u00e9diger et \u00e0 argumenter'];
+    let evHead='<tr><td bgcolor="#16294C" style="padding:6px 10px;font-family:Arial;font-size:9pt;font-weight:bold;color:#fff">COMP\u00c9TENCE \u00c9VALU\u00c9E</td>';
+    for(let m=1;m<=5;m++) evHead+='<td bgcolor="#16294C" align="center" width="60" style="padding:6px;font-family:Arial;font-size:9pt;font-weight:bold;color:#fff">'+m+'</td>';
+    evHead+='</tr>';
+    let evBody='';
+    for(let n=1;n<=7;n++){
+      let lab=n+'.&nbsp; '+evLab[n-1];
+      if(n===2){ const lvb=esc(val('ev_lvb')); lab='2.&nbsp; Mon niveau en LVB \u2014 pr\u00e9cisez : <b>'+(lvb||'____________')+'</b>'; }
+      evBody+='<tr><td style="border:1px solid #D8D2C4;background:#FBF8F1;padding:7px 10px;font-family:Arial;font-size:10.5pt;color:#1E2636">'+lab+'</td>';
+      for(let m=1;m<=5;m++){ evBody+='<td align="center" style="border:1px solid #D8D2C4;padding:6px;font-family:Arial;font-size:13pt;color:#16294C">'+(chk('ev'+n+'_'+m)?'\u2612':'\u2610')+'</td>'; }
+      evBody+='</tr>';
+    }
+    const sec09=wHeader('09','AUTO-\u00c9VALUATION','JE ME POSITIONNE')
+      +'<div style="font-family:Arial;font-size:9.5pt;color:#1E2636;margin:6px 0 6px"><b style="color:#16294C">\u00c9chelle :</b> 1 = tr\u00e8s en difficult\u00e9 \u2192 5 = ma\u00eetrise parfaite ou quasi parfaite &nbsp;<i>(cochez une case par ligne)</i></div>'
+      +'<table width="'+WW+'" cellspacing="0" cellpadding="0" style="border-collapse:collapse">'+evHead+evBody+'</table>';
     const strip='<table width="'+WW+'" cellspacing="0" cellpadding="0" style="margin-top:2px"><tr>'
       +'<td bgcolor="#C9A24B" style="padding:6px 12px;font-family:Georgia,serif;font-weight:bold;font-size:11pt;color:#16294C">PASSEPORT PERSONNEL \u00c9TUDIANT</td>'
       +'<td bgcolor="#23365E" align="right" style="padding:6px 12px;font-family:Arial;font-size:10pt;color:#FFFFFF">Promotion <b style="color:#E9DCB8">2026 \u2013 2028</b></td>'
@@ -593,7 +680,7 @@
       +'P&lt;FRA&lt;MARMIER&lt;&lt;COMMERCE&lt;INTERNATIONAL&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>BTSCI&lt;&lt;PONTARLIER&lt;&lt;XAVIER&lt;MARMIER&lt;25&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</td></tr></table>';
     const banner='<img src="'+BANNER_PNG+'" width="'+WW+'" style="display:block">';
     return banner+strip+wSection(sec01)+wSection(sec02)+wSection(sec03)+wSection(sec04)
-      +wSection(sec05)+wSection(sec06)+wSection(sec07)+wSection(sec08)+mrz;
+      +wSection(sec05)+wSection(sec06)+wSection(sec07)+wSection(sec08)+wSection(sec09)+mrz;
   }
   function downloadWord(){
     const shell='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">'
@@ -636,3 +723,4 @@
 </script>
 </body>
 </html>
+
